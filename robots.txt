@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://carve-biorrefinaria-agroindustrial-1d2f.onrender.com/sitemap.xml
